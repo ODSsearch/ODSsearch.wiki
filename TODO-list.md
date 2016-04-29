@@ -1,4 +1,4 @@
 # TODO list
 
-* vybrať knižnicu (jopendocument?)
+* vybrať knižnicu (jOpenDocument?)
 * vytvoriť testovací spreadsheet
