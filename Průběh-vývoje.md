@@ -18,5 +18,5 @@
  * domumentace
 
 **Časový harmonogram**
-25. - 29. 4. 2016 - vytvoření týmu, první týmová porada, rozdělení rolí, vytvoření GitHubu, Wiki stránek
-30. 4. - 13. 5. 2016 - vybrání knihovny, která bude využita pro získání dat z SpreadSheetu ODS. Práce na backendu, vytvoření konzolové aplikace pro vyhledávání, dokumentace projektu
+* 25. - 29. 4. 2016 - vytvoření týmu, první týmová porada, rozdělení rolí, vytvoření GitHubu, Wiki stránek
+* 30. 4. - 13. 5. 2016 - vybrání knihovny, která bude využita pro získání dat z SpreadSheetu ODS. Práce na backendu, vytvoření konzolové aplikace pro vyhledávání, dokumentace projektu
