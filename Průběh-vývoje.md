@@ -1,22 +1,22 @@
-# Průběh vývoje
+# Progress Report
 
-**Týmové porady:**
-* 29. 4. 2016 - První týmová porada:
- * konzultace u vedoucího projektu
- * rozdělení rolí
- * vytvoření GitHub
- * vytvoření Wiki stránek 
-* 7. 5. 2016 - Druhá týmová porada:
- * diskuze o výběru vhodné knihovny - vybrána jOpenDocument
- * představení prvního návrhu implementace vyhledávání s pomocí JOpenDokument
- * návrh kostry celého projektu
-* 12. 5. 2016 - Třetí týmová porada:
- * práce na diagramech tříd konceptu
- * úprava Wiki stránek
-* 13. 5. 2016 - Čtvrtá týmová porada:
- * dokončení diagramů tříd konceptu
- * domumentace
+**Team meetings:**
+* 29. 4. 2016 - First team meeting:
+ * consultation with the supervisor
+ * role division
+ * creation of GitHub
+ * creation of Wiki pages
+* 7. 5. 2016 - Second team meeting:
+ * disscussion about proper library - jOpenDocument library chosen
+ * demonstration of the first implementation of search by jOpenDocument library
+ * project backbone design
+* 12. 5. 2016 - Third team meeting:
+ * designing of class diagrams of the concept
+ * Wiki pages updates
+* 13. 5. 2016 - Fourth team meeting:
+ * finalization of the design of class diagrams of the concept
+ * documentation
 
-**Časový harmonogram**
-* 25. - 29. 4. 2016 - vytvoření týmu, první týmová porada, rozdělení rolí, vytvoření GitHubu, Wiki stránek
-* 30. 4. - 13. 5. 2016 - vybrání knihovny, která bude využita pro získání dat z SpreadSheetu ODS. Práce na backendu, vytvoření konzolové aplikace pro vyhledávání, dokumentace projektu
+**Time schedule**
+* 25. - 29. 4. 2016 - team creation, first team meeting, role division, GitHub creation, Wiki pages creation
+* 30. 4. - 13. 5. 2016 - chosing of the library for data collection from ODS Spreadsheet. Work on backend of the application - console application creation for search in ODS document, documentation of the project
