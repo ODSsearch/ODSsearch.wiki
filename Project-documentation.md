@@ -34,4 +34,4 @@ Studenti navrhnou a implementují webovou aplikaci v jazyce Java, která umožn�
 
 ## Basic Concept
 ### Class Diagram
-![Class Diagram](https://github.com/ODSsearch/ODSsearch/blob/master/docs/Class_Diagram.png)
+![Class Diagram](https://github.com/ODSsearch/ODSsearch/blob/master/docs/ODSSearch Class Diagram.png)
