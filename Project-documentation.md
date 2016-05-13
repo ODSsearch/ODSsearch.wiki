@@ -25,13 +25,13 @@ Studenti navrhnou a implementují webovou aplikaci v jazyce Java, která umožn�
 
 ## Used Project Environments:
 
-InteliJ IDEA
-NetBeans
-Visual Paradigm 
+* InteliJ IDEA
+* NetBeans
+* Visual Paradigm 
 
 ## Libraries
-jUnit
-jOpenDocument
+* jUnit
+* jOpenDocument
 
 # Basic Concept
 ## Class Diagram
