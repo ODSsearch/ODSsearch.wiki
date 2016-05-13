@@ -29,8 +29,8 @@ Studenti navrhnou a implementují webovou aplikaci v jazyce Java, která umožn�
 * Visual Paradigm 
 
 ### Libraries
-jUnit
-jOpenDocument
+* jUnit
+* jOpenDocument
 
 ## Basic Concept
 ### Class Diagram
