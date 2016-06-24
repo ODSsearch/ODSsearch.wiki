@@ -29,4 +29,4 @@
  * wiki finalization
  * project webpage finalization
  * presentation finalization
-
+* 28. 6. 2016 - Project presentation
