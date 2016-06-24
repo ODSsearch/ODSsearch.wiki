@@ -21,7 +21,7 @@ Implement web application on Java platform which provides searching capabilities
 
 ### Libraries
 * jUnit
-* jOpenDocument (http://www.jopendocument.org/)
+* jOpenDocument
 * Spring Boot
 
 ## Basic Concept
