@@ -7,6 +7,6 @@
 
 # Supervisors
 
-* [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek)
+* [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek) - main supervisor
 * [doc. RNDr. Tomáš Pitner, Ph.D.](https://github.com/tpitner)
 * [RNDr. Adam Rambousek, Ph.D.](https://github.com/rambousek)
