@@ -25,5 +25,9 @@ Implement web application on Java platform which provides searching capabilities
 * Spring Boot
 
 ## Basic Concept
+
+### Use Case Diagram
+![Use Case Diagram](https://github.com/ODSsearch/ODSsearch/blob/master/docs/Use%20Case%20Diagram.png)
+
 ### Class Diagram
 ![Class Diagram](https://github.com/ODSsearch/ODSsearch/blob/master/docs/ODSSearch Class Diagram.png)
