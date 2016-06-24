@@ -1,10 +1,9 @@
-# Introduction
-
-Documentation for project ODSsearch.
-
 ## Information
-### Name
+### Title (Czech)
 Vyhledávání dat v souboru ve formátu Open Document Spreadsheet (Web)
+
+### Title (English)
+Searching for data in Open Document Spreadsheets (Web)
 
 ### Subject
 PB138 Moderní značkovací jazyky a jejich aplikace (jaro 2016)
