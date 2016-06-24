@@ -19,7 +19,7 @@ Implement web application on Java platform which provides searching capabilities
 * NetBeans
 * Visual Paradigm 
 
-### Libraries
+### Libraries and Frameworks
 * jUnit
 * jOpenDocument
 * Spring Boot
