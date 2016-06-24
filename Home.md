@@ -1,1 +1,1 @@
-Welcome to the ODSsearch wiki!
+This is the wiki page of "Searching for data in Open Document Spreadsheet format (Web interface)" project. This project was created as part of [PB138 Modern Markup Languages and Their Applications](https://is.muni.cz/predmet/fi/jaro2012/PB138?lang=en) subject taught at The Faculty of Informatics at Masaryk University, Brno, Czech Republic.
