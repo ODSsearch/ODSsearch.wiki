@@ -30,7 +30,8 @@ Studenti navrhnou a implementují webovou aplikaci v jazyce Java, která umožn�
 
 ### Libraries
 * jUnit
-* jOpenDocument
+* jOpenDocument (http://www.jopendocument.org/)
+* Spring Boot
 
 ## Basic Concept
 ### Class Diagram
