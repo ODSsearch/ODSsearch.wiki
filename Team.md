@@ -10,3 +10,9 @@
 * [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek) - main supervisor
 * [doc. RNDr. Tomáš Pitner, Ph.D.](https://github.com/tpitner)
 * [RNDr. Adam Rambousek, Ph.D.](https://github.com/rambousek)
+
+# Reports
+* Karolína Božková: [DocBook](https://github.com/ODSsearch/ODSsearch/blob/gh-pages/reports/422243_bozkova_karolina/report.xml), [HTML](https://github.com/ODSsearch/ODSsearch/blob/gh-pages/reports/422243_bozkova_karolina/html/report.html), [PDF](https://github.com/ODSsearch/ODSsearch/blob/gh-pages/reports/422243_bozkova_karolina/pdf/report.pdf)
+* Miroslav Kubus:
+* Karel Tesař:
+* Viktória Tóthová:
